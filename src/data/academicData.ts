@@ -168,6 +168,20 @@ export const AWARDS_HONORS_LIST: AwardHonor[] = [
 
 export const PUBLICATIONS_LIST: Publication[] = [
   {
+    id: "pub-7",
+    title: "Imaging-based contrast source inversion for biharmonic inverse scattering with phased and phaseless data",
+    authors: ["Dinh-Liem Nguyen", "Nhung H. Nguyen", "Thi-Phong Nguyen"],
+    venue: "Submitted",
+    year: "",
+    status: "submitted",
+    tags: [],
+    bibtex: `@unpublished{nguyenimagingbiharmonic,
+  title={Imaging-based contrast source inversion for biharmonic inverse scattering with phased and phaseless data},
+  author={Nguyen, Dinh-Liem and Nguyen, Nhung H. and Nguyen, Thi-Phong},
+  note={Submitted}
+}`
+  },
+  {
     id: "pub-6",
     title: "A modal compressional-shear weighted imaging function for inverse elastic scattering by penetrable periodic structures",
     authors: ["Shumaila Ambreen", "Dinh-Liem Nguyen", "Nhung H. Nguyen"],
@@ -664,6 +678,13 @@ export const MENTORED_STUDENTS_LIST: MentoredStudent[] = [
 ];
 
 export const MENTORING_ACTIVITIES_LIST: MentoringActivity[] = [
+  {
+    id: "act-17",
+    title: "Mathematics Modeling Section at Manhattan High School",
+    role: "Assistant",
+    term: "Fall 2026",
+    description: "Manhattan, Kansas"
+  },
   {
     id: "act-16",
     title: "Mathematics Modeling Section at K-State’s Annual Education Day Game",
